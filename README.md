@@ -1,6 +1,6 @@
  Branch Position
 
-Daily branch position message maker for GUMCCSL Nanded, Seloo Branch.
+Daily branch position message maker.
 
 Upload the day's two PDF reports and the app builds the WhatsApp-ready position message automatically. The Branch Manager checks it, then sends it to the Position group for senior management.
 
@@ -74,7 +74,6 @@ CASH IN HAND - 2,00,000/-
 - The PDFs are read inside your browser. Nothing is uploaded to any server.
 - The app also works without an internet connection once the page has loaded.
 - The mobile number and email you type are saved only in your own browser.
-- This repository contains only the app code. Never upload real reports or screenshots of real figures here.
 
  Notes
 
@@ -89,5 +88,4 @@ CASH IN HAND - 2,00,000/-
 - Hosted free on GitHub Pages
 
  Developer
-
-Akash Ravi Sontakke, Seloo Branch, GUMCCSL Nanded
+Akash Ravi Sontakke
